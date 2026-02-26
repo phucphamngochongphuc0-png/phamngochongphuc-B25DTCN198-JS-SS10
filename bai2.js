@@ -8,15 +8,18 @@ let player = {
 
 let addPerformanceScore = (player) => {
     let performance = (player.goals + player.assists) / player.matchesPlayed;
-
     performance = Number(performance.toFixed(2));
-
     player.performancePerMatch = performance;
-
-    player.isKeyPlayer = performance >= 1.0 
-    
-
-    console.log(player);
-    
+    player.isKeyPlayer = player.performance >= 1.0; // hoặc 
+    console.log(player); 
 };
+
 addPerformanceScore(player);
+
+
+
+
+
+
+
+
